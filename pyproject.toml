@@ -1,0 +1,12 @@
+[project]
+name = "location-based-avengers-movie-title-and-cast-generator"
+version = "0.1.0"
+description = "Streamlit app that generates movie titles and casts using LangChain"
+requires-python = ">=3.11"
+
+dependencies = [
+    "streamlit==1.53.0",
+    "langchain==1.2.7",
+    "langchain-core==1.2.7",
+    "langchain-openai==1.1.7",
+]
